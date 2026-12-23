@@ -1,0 +1,17 @@
+
+<!DOCTYPE suite SYSTEM
+	"https://testng.org/testng-1.0.dtd" >
+
+<suite name="Ashwin suite">
+
+	<test name="Verify Title TestCase">
+
+		<classes>
+
+			<class name="Mycompany.Gitworkflow.MyTestCase"/>
+
+		</classes>
+
+	</test>
+
+</suite>
