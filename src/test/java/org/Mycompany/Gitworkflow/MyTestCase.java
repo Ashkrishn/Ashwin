@@ -12,6 +12,7 @@ public class MyTestCase {
 	
 	WebDriver driver;
 	
+	
 @BeforeTest
 	public void setup()
 	{
@@ -19,6 +20,7 @@ public class MyTestCase {
 	 options.addArguments("--headless=new");  // Run Chrome in headless mode
 	 options.addArguments("--no-sandbox");    //run in docker environment
 	 options.addArguments("--disable-dev-shm-usage");  //disable /dev/shm usage
+	 System.out.println("Launching Chrome browser in headless mode");
 	 
 		driver = new ChromeDriver(options);
 		
